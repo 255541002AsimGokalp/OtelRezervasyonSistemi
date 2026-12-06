@@ -44,7 +44,7 @@
             // 
             // gridOdalar
             // 
-            gridOdalar.Location = new Point(133, 94);
+            gridOdalar.Location = new Point(219, 109);
             gridOdalar.MainView = gridView1;
             gridOdalar.Name = "gridOdalar";
             gridOdalar.Size = new Size(500, 250);
@@ -58,7 +58,7 @@
             // 
             // txtOdaNo
             // 
-            txtOdaNo.Location = new Point(74, 31);
+            txtOdaNo.Location = new Point(36, 49);
             txtOdaNo.Name = "txtOdaNo";
             txtOdaNo.Size = new Size(156, 22);
             txtOdaNo.TabIndex = 1;
@@ -66,7 +66,7 @@
             // spnFiyat
             // 
             spnFiyat.EditValue = new decimal(new int[] { 0, 0, 0, 0 });
-            spnFiyat.Location = new Point(41, 179);
+            spnFiyat.Location = new Point(57, 216);
             spnFiyat.Name = "spnFiyat";
             spnFiyat.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
             spnFiyat.Size = new Size(156, 24);
@@ -74,7 +74,7 @@
             // 
             // btnEkle
             // 
-            btnEkle.Location = new Point(328, 35);
+            btnEkle.Location = new Point(351, 35);
             btnEkle.Name = "btnEkle";
             btnEkle.Size = new Size(118, 36);
             btnEkle.TabIndex = 3;
@@ -82,7 +82,7 @@
             // 
             // btnSil
             // 
-            btnSil.Location = new Point(76, 399);
+            btnSil.Location = new Point(74, 364);
             btnSil.Name = "btnSil";
             btnSil.Size = new Size(118, 36);
             btnSil.TabIndex = 4;
