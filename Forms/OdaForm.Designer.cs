@@ -35,6 +35,8 @@
             btnEkle = new DevExpress.XtraEditors.SimpleButton();
             btnSil = new DevExpress.XtraEditors.SimpleButton();
             cmbOdaTipi = new DevExpress.XtraEditors.ComboBoxEdit();
+            labelControl1 = new DevExpress.XtraEditors.LabelControl();
+            labelControl2 = new DevExpress.XtraEditors.LabelControl();
             ((System.ComponentModel.ISupportInitialize)gridOdalar).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)txtOdaNo.Properties).BeginInit();
@@ -58,7 +60,7 @@
             // 
             // txtOdaNo
             // 
-            txtOdaNo.Location = new Point(36, 49);
+            txtOdaNo.Location = new Point(14, 97);
             txtOdaNo.Name = "txtOdaNo";
             txtOdaNo.Size = new Size(156, 22);
             txtOdaNo.TabIndex = 1;
@@ -66,7 +68,7 @@
             // spnFiyat
             // 
             spnFiyat.EditValue = new decimal(new int[] { 0, 0, 0, 0 });
-            spnFiyat.Location = new Point(57, 216);
+            spnFiyat.Location = new Point(14, 187);
             spnFiyat.Name = "spnFiyat";
             spnFiyat.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] { new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo) });
             spnFiyat.Size = new Size(156, 24);
@@ -96,11 +98,29 @@
             cmbOdaTipi.Size = new Size(156, 22);
             cmbOdaTipi.TabIndex = 5;
             // 
+            // labelControl1
+            // 
+            labelControl1.Location = new Point(57, 75);
+            labelControl1.Name = "labelControl1";
+            labelControl1.Size = new Size(47, 16);
+            labelControl1.TabIndex = 6;
+            labelControl1.Text = "Oda No:";
+            // 
+            // labelControl2
+            // 
+            labelControl2.Location = new Point(57, 165);
+            labelControl2.Name = "labelControl2";
+            labelControl2.Size = new Size(74, 16);
+            labelControl2.TabIndex = 7;
+            labelControl2.Text = "Günlük Fiyat:";
+            // 
             // OdaForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(labelControl2);
+            Controls.Add(labelControl1);
             Controls.Add(cmbOdaTipi);
             Controls.Add(btnSil);
             Controls.Add(btnEkle);
@@ -116,6 +136,7 @@
             ((System.ComponentModel.ISupportInitialize)spnFiyat.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)cmbOdaTipi.Properties).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -127,5 +148,7 @@
         private DevExpress.XtraEditors.SimpleButton btnEkle;
         private DevExpress.XtraEditors.SimpleButton btnSil;
         private DevExpress.XtraEditors.ComboBoxEdit cmbOdaTipi;
+        private DevExpress.XtraEditors.LabelControl labelControl1;
+        private DevExpress.XtraEditors.LabelControl labelControl2;
     }
 }

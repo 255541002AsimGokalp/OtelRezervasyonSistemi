@@ -35,6 +35,9 @@
             txtTcKimlikNo = new DevExpress.XtraEditors.TextEdit();
             btnEkle = new DevExpress.XtraEditors.SimpleButton();
             btnSil = new DevExpress.XtraEditors.SimpleButton();
+            labelControl1 = new DevExpress.XtraEditors.LabelControl();
+            labelControl2 = new DevExpress.XtraEditors.LabelControl();
+            labelControl3 = new DevExpress.XtraEditors.LabelControl();
             ((System.ComponentModel.ISupportInitialize)gridMusteriler).BeginInit();
             ((System.ComponentModel.ISupportInitialize)gridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)txtAdSoyad.Properties).BeginInit();
@@ -44,7 +47,7 @@
             // 
             // gridMusteriler
             // 
-            gridMusteriler.Location = new Point(185, 111);
+            gridMusteriler.Location = new Point(208, 82);
             gridMusteriler.MainView = gridView1;
             gridMusteriler.Name = "gridMusteriler";
             gridMusteriler.Size = new Size(500, 250);
@@ -58,7 +61,7 @@
             // 
             // txtAdSoyad
             // 
-            txtAdSoyad.Location = new Point(25, 62);
+            txtAdSoyad.Location = new Point(23, 96);
             txtAdSoyad.Name = "txtAdSoyad";
             txtAdSoyad.Size = new Size(156, 22);
             txtAdSoyad.TabIndex = 1;
@@ -93,11 +96,38 @@
             btnSil.TabIndex = 5;
             btnSil.Text = "Seçili Müşteriyi Sil";
             // 
+            // labelControl1
+            // 
+            labelControl1.Location = new Point(65, 74);
+            labelControl1.Name = "labelControl1";
+            labelControl1.Size = new Size(59, 16);
+            labelControl1.TabIndex = 6;
+            labelControl1.Text = "Ad Soyad:";
+            // 
+            // labelControl2
+            // 
+            labelControl2.Location = new Point(65, 162);
+            labelControl2.Name = "labelControl2";
+            labelControl2.Size = new Size(48, 16);
+            labelControl2.TabIndex = 7;
+            labelControl2.Text = "Telefon:";
+            // 
+            // labelControl3
+            // 
+            labelControl3.Location = new Point(65, 254);
+            labelControl3.Name = "labelControl3";
+            labelControl3.Size = new Size(77, 16);
+            labelControl3.TabIndex = 8;
+            labelControl3.Text = "TC Kimlik No:";
+            // 
             // MusteriForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(labelControl3);
+            Controls.Add(labelControl2);
+            Controls.Add(labelControl1);
             Controls.Add(btnSil);
             Controls.Add(btnEkle);
             Controls.Add(txtTcKimlikNo);
@@ -113,6 +143,7 @@
             ((System.ComponentModel.ISupportInitialize)txtTelefon.Properties).EndInit();
             ((System.ComponentModel.ISupportInitialize)txtTcKimlikNo.Properties).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -127,5 +158,8 @@
         private DevExpress.XtraEditors.TextEdit txtTcKimlikNo;
         private DevExpress.XtraEditors.SimpleButton btnEkle;
         private DevExpress.XtraEditors.SimpleButton btnSil;
+        private DevExpress.XtraEditors.LabelControl labelControl1;
+        private DevExpress.XtraEditors.LabelControl labelControl2;
+        private DevExpress.XtraEditors.LabelControl labelControl3;
     }
 }

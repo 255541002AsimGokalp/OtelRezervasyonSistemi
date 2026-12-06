@@ -10,6 +10,11 @@ public partial class Form1 : Form
             Forms.MusteriForm musteriForm = new Forms.MusteriForm();
             musteriForm.ShowDialog();
         };
+        btnRezervasyonlar.Click += (s, e) =>
+        {
+            Forms.RezervasyonForm rezervasyonForm = new Forms.RezervasyonForm();
+            rezervasyonForm.ShowDialog();
+        };
     }
 
     private void btnOdalar_Click(object sender, EventArgs e)
