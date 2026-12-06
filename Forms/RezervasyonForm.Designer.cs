@@ -110,9 +110,9 @@
             // 
             // btnIptalEt
             // 
-            btnIptalEt.Location = new Point(465, 356);
+            btnIptalEt.Location = new Point(397, 356);
             btnIptalEt.Name = "btnIptalEt";
-            btnIptalEt.Size = new Size(118, 36);
+            btnIptalEt.Size = new Size(191, 36);
             btnIptalEt.TabIndex = 6;
             btnIptalEt.Text = "Seçili Rezervasyonu İptal Et";
             // 

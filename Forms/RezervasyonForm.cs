@@ -31,6 +31,9 @@ namespace OtelRezervasyonSistemi.Forms
 
         private void VerileriYukle()
         {
+            lkpOda.Properties.NullText = "Oda seçiniz...";
+            lkpMusteri.Properties.NullText = "Müşteri seçiniz...";
+
             // Sadece müsait odaları getir
             lkpOda.Properties.DataSource = _odaService.MusaitOdalariGetir();
             lkpOda.Properties.DisplayMember = "OdaNo";
