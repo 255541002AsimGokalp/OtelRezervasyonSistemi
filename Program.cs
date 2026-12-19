@@ -1,20 +1,24 @@
-namespace OtelRezervasyonSistemi;
+using System;
+using System.Windows.Forms;
+using DevExpress.LookAndFeel;
+using DevExpress.Skins;
+using OtelRezervasyonSistemi.Forms;
 
-static class Program
+namespace OtelRezervasyonSistemi
 {
-    /// <summary>
-    ///  The main entry point for the application.
-    /// </summary>
-    [STAThread]
-    static void Main()
+    internal static class Program
     {
-        // To customize application configuration such as set high DPI settings or default font,
-        // see https://aka.ms/applicationconfiguration.
-        ApplicationConfiguration.Initialize();
-        using (var db = new OtelRezervasyonSistemi.DataAccess.OtelDbContext())
+        [STAThread]
+        static void Main()
         {
-            db.Database.EnsureCreated();
+            ApplicationConfiguration.Initialize();
+
+            // Modern DevExpress Teması
+            UserLookAndFeel.Default.SetSkinStyle(SkinStyle.WXI, SkinSvgPalette.WXI.Darkness);
+            SkinManager.EnableFormSkins();
+
+            // Eski form yerine yeni Ribbon + Sekmeli Ana Ekranı başlat
+            Application.Run(new ModernAnaForm());
         }
-        Application.Run(new Form1());
-    }    
+    }
 }

@@ -1,47 +1,31 @@
 # Otel Rezervasyon ve Yönetim Sistemi
 
-**Ders:** Nesne Tabanlı Programlama (2. Sınıf Dönem Projesi)  
-**Öğrenci:** Asım GÖKALP  
-**Öğrenci No:** 255541002  
-
-## Proje Hakkında
-Bir otelin oda, müşteri ve rezervasyon süreçlerini yönetmek amacıyla C#, .NET Windows Forms, Entity Framework Core ve DevExpress bileşenleri kullanılarak geliştirilmiş, katmanlı mimariye sahip masaüstü uygulamasıdır.
+C# (.NET Windows Forms), **DevExpress**, **Entity Framework Core (SQLite)** ve **Google Gemini AI** kullanılarak katmanlı mimariyle geliştirilmiş modern masaüstü otel yönetim ve rezervasyon uygulaması.
 
 ## Özellikler
-- **Ana Menü & Canlı İstatistikler:** Toplam oda, müsait oda, kayıtlı müşteri sayısı ve toplam gelir bilgilerinin anlık takibi.
-- **Oda Yönetimi:** Oda ekleme, listeleme, silme ve müsaitlik durumunun takibi.
-- **Müşteri Yönetimi:** Müşteri kaydı oluşturma, listeleme ve silme işlemleri.
-- **Rezervasyon İşlemleri:** Yalnızca müsait odaların listelenmesi, giriş-çıkış tarihine göre otomatik toplam tutar hesaplama, rezervasyon oluşturma ve iptal edildiğinde odanın tekrar müsait duruma geçmesi.
-
-## Kullanılan Teknolojiler
-- **Dil ve Platform:** C# / .NET (Windows Forms)
-- **Geliştirme Ortamı:** Visual Studio
-- **Arayüz Bileşenleri:** DevExpress WinForms (`GridControl`, `LookUpEdit`, `DateEdit`, `SimpleButton`, `XtraMessageBox`)
-- **Veritabanı ve ORM:** SQLite & Entity Framework Core
-- **Mimari:** Katmanlı Mimari (`Entities`, `DataAccess`, `Business`, `Forms`) & Generic Repository (`IRepository<T>`)
-- **Sürüm Kontrolü:** Git & GitHub
-
-## Proje Yapısı
-- `Entities/`: Veritabanı varlık sınıfları (`Oda`, `Musteri`, `Rezervasyon`, `BaseEntity`)
-- `DataAccess/`: EF Core `OtelDbContext` ve Generic Repository altyapısı
-- `Business/`: İş kuralları ve servis sınıfları (`OdaService`, `MusteriService`, `RezervasyonService`)
-- `Forms/`: DevExpress tabanlı kullanıcı arayüzü formları
+- **Modern Arayüz:** DevExpress `WXI` teması, sol yan menü (Sidebar) ve sekmeli MDI (`XtraTabbedMdiManager`) yapısı.
+- **Katmanlı Mimari:** `Entities`, `DataAccess`, `Business` ve `Forms` katmanları ile sürdürülebilir yapı.
+- **Temel Modüller:** Oda Yönetimi, Müşteri Yönetimi ve Rezervasyon İşlemleri (CRUD).
+- **Akıllı Oda Öneri Asistanı (Gemini AI):** Müşteri ihtiyacına ve tarih aralığına göre müsait odaları analiz edip önerir (API erişilemezse kural tabanlı yedek motor devreye girer).
+- **AI Otel Sohbet Botu:** Veritabanındaki güncel oda, müşteri ve rezervasyon durumuna göre doğal dilde soruları yanıtlar.
 
 ## Ekran Görüntüleri
 
-### Ana Menü
-![Ana Menü](screenshots/ana-menu.png)
+### Akıllı Oda Öneri Asistanı
+![AI Oda Öneri](screenshots/ai-oda-oneri.png)
 
-### Oda Yönetimi
-![Oda Yönetimi](screenshots/oda-yonetimi.png)
+### AI Otel Sohbet Botu
+![AI Sohbet Botu](screenshots/ai-sohbet.png)
 
-### Müşteri Yönetimi
-![Müşteri Yönetimi](screenshots/musteri-yonetimi.png)
-
-### Rezervasyon İşlemleri
-![Rezervasyon İşlemleri](screenshots/rezervasyon.png)
+### Modern Yönetim Paneli
+![Modern Yönetim](screenshots/modern-yonetim.png)
 
 ## Kurulum ve Çalıştırma
-1. Repoyu klonlayın:
-   ```bash
-   git clone [https://github.com/255541002AsimGokalp/OtelRezervasyonSistemi.git](https://github.com/255541002AsimGokalp/OtelRezervasyonSistemi.git)
+1. Projeyi klonlayın ve Visual Studio ile `OtelRezervasyonSistemi.csproj` dosyasını açın.
+2. Proje kök dizininde `appsettings.json` dosyası oluşturup kendi Gemini API anahtarınızı ekleyin (`.gitignore` ile gizlenmiştir):
+   ```json
+   {
+     "GeminiApiKey": "BURAYA_GEMINI_API_ANAHTARINIZ"
+   }
+   ```
+3. Visual Studio'da `appsettings.json` için **Çıkış Dizinine Kopyala -> Her zaman kopyala** ayarını seçin ve **F5** ile çalıştırın.
